@@ -14,7 +14,7 @@ FUTO Keyboard is a free, open-source, privacy-first keyboard for Android. Tahoe 
 
 **Requirements:** [FUTO Keyboard](https://keyboard.futo.tech) v0.1.30 or newer (the version that introduced ZIP theme loading).
 
-1. Download the theme ZIP from this repository.
+1. Download `TahoeBoardTheme.zip` from this repository (click the file, then the download icon).
 2. Open FUTO Keyboard settings: long-press the comma key on the keyboard, or open the FUTO Keyboard app from your launcher.
 3. Go to **Themes** and tap the **+** button.
 4. Tap **Load ZIP Theme**.
@@ -22,11 +22,22 @@ FUTO Keyboard is a free, open-source, privacy-first keyboard for Android. Tahoe 
 
 ## Custom icons
 
-Tahoe Board ships with hand-crafted, iOS-style icons for the keys that support icon replacement: the emoji picker, shift, return/enter, backspace, globe (language switch) and microphone. They were drawn from scratch as smooth, transparent PNGs sized for FUTO Keyboard's icon slots (360 x 360 px).
+Tahoe Board ships with hand-crafted, iOS-style icons for the keys that support icon replacement: the emoji picker, shift, return/enter, backspace, globe (language switch) and microphone. They were drawn from scratch as smooth, transparent PNGs sized for FUTO Keyboard's icon slots (360 x 360 px). The source files live in [`assets/icons/`](assets/icons/).
 
 ## Inspiration
 
-*(reference image coming soon)*
+The reference look that inspired the theme:
+
+![The reference that inspired Tahoe Board](docs/reference.jpg)
+
+## Repository structure
+
+```
+TahoeBoardTheme.zip   The theme, ready to import into FUTO Keyboard
+assets/icons/         The custom 360 px key icons (transparent PNG)
+docs/                 Reference material
+screenshots/          Screenshots of the theme in use
+```
 
 ## Making changes
 
