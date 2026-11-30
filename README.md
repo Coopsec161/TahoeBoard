@@ -37,10 +37,13 @@ The reference look that inspired the theme:
 ## Repository structure
 
 ```
-TahoeBoardTheme.zip   The theme, ready to import into FUTO Keyboard
-assets/icons/         The custom 360 px key icons (transparent PNG)
-docs/                 Reference material
-screenshots/          Screenshots of the theme in use
+TahoeBoardTheme.zip      The theme, ready to import into FUTO Keyboard
+assets/icons/            Custom 360 px key icons (transparent PNG)
+docs/logo.png            Project logo (shown at the top of this README)
+docs/reference.jpg       The reference look that inspired the theme
+docs/social-banner.png   Link preview / social media banner
+screenshots/             Screenshots of the theme in use
+LICENSE                  CC BY-NC-SA 4.0 license text
 ```
 
 ## Making changes
