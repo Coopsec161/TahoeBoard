@@ -6,6 +6,11 @@
 
 > The iOS keyboard look, finally on Android.
 
+<p align="center">
+  <a href="https://github.com/Coopsec161/TahoeBoard/releases"><img src="https://img.shields.io/github/v/release/Coopsec161/TahoeBoard?style=flat-square" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-3fb2f0?style=flat-square" alt="License"></a>
+  <a href="https://keyboard.futo.tech"><img src="https://img.shields.io/badge/Requires-FUTO%20Keyboard%20v0.1.30%2B-8ab4f8?style=flat-square" alt="FUTO Keyboard"></a>
+</p>
 **Tahoe Board** is a custom theme for [FUTO Keyboard](https://keyboard.futo.tech) that brings the Apple "Tahoe" aesthetic to Android. It started with a simple frustration: there was no keyboard that truly captured the iOS look, so I built one myself using FUTO's theme tools.
 
 FUTO Keyboard is a free, open-source, privacy-first keyboard for Android. Tahoe Board pushes its theming system to recreate the clean Apple look: iOS-style colors, key styling and custom-drawn key icons.
