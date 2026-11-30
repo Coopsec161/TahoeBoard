@@ -8,7 +8,7 @@ FUTO Keyboard is a free, open-source, privacy-first keyboard for Android. Tahoe 
 
 ## Screenshots
 
-*(coming soon)*
+![Tahoe Board in use](screenshots/Screenshot_20261130-142342.png)
 
 ## Installation
 
