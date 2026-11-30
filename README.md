@@ -1,2 +1,44 @@
-# TahoeBoard
-An iOS-inspired theme for FUTO Keyboard -- the Apple "Tahoe" look, now on Android.
+# Tahoe Board
+
+> The iOS keyboard look, finally on Android.
+
+**Tahoe Board** is a custom theme for [FUTO Keyboard](https://keyboard.futo.tech) that brings the Apple "Tahoe" aesthetic to Android. It started with a simple frustration: there was no keyboard that truly captured the iOS look, so I built one myself using FUTO's theme tools.
+
+FUTO Keyboard is a free, open-source, privacy-first keyboard for Android. Tahoe Board pushes its theming system to recreate the clean Apple look: iOS-style colors, key styling and custom-drawn key icons.
+
+## Screenshots
+
+*(coming soon)*
+
+## Installation
+
+**Requirements:** [FUTO Keyboard](https://keyboard.futo.tech) v0.1.30 or newer (the version that introduced ZIP theme loading).
+
+1. Download the theme ZIP from this repository.
+2. Open FUTO Keyboard settings: long-press the comma key on the keyboard, or open the FUTO Keyboard app from your launcher.
+3. Go to **Themes** and tap the **+** button.
+4. Tap **Load ZIP Theme**.
+5. Pick the ZIP you downloaded. **Tahoe Board** now appears in your theme list: tap it to apply.
+
+## Custom icons
+
+Tahoe Board ships with hand-crafted, iOS-style icons for the keys that support icon replacement: the emoji picker, shift, return/enter, backspace, globe (language switch) and microphone. They were drawn from scratch as smooth, transparent PNGs sized for FUTO Keyboard's icon slots (360 x 360 px).
+
+## Inspiration
+
+*(reference image coming soon)*
+
+## Making changes
+
+The theme was built with FUTO's theme maker. Want to tweak it?
+
+- FUTO's advanced [Theme Editor](https://keyboard.futo.tech/theme-editor/) lets you edit colors, icons, fonts and key shapes in the browser.
+- The [advanced theming docs](https://docs.keyboard.futo.tech/theme/advanced) explain the `theme.txt` format and options.
+
+Pull requests and ideas are welcome.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+Apple, iOS and related marks are trademarks of Apple Inc. This is an independent fan-made theme, not affiliated with or endorsed by Apple. FUTO Keyboard is a product of FUTO; this theme is also unofficial.
