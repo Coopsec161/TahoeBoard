@@ -50,6 +50,6 @@ Pull requests and ideas are welcome.
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [CC BY-NC-SA 4.0 License](LICENSE). In short: you are free to share and adapt Tahoe Board for **non-commercial** purposes, as long as you give credit and release adaptations under the same license. Selling it, or versions of it, is not permitted.
 
 Apple, iOS and related marks are trademarks of Apple Inc. This is an independent fan-made theme, not affiliated with or endorsed by Apple. FUTO Keyboard is a product of FUTO; this theme is also unofficial.
