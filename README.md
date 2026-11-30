@@ -1,5 +1,9 @@
 # Tahoe Board
 
+<p align="center">
+  <img src="docs/logo.png" width="160" alt="Tahoe Board logo">
+</p>
+
 > The iOS keyboard look, finally on Android.
 
 **Tahoe Board** is a custom theme for [FUTO Keyboard](https://keyboard.futo.tech) that brings the Apple "Tahoe" aesthetic to Android. It started with a simple frustration: there was no keyboard that truly captured the iOS look, so I built one myself using FUTO's theme tools.
